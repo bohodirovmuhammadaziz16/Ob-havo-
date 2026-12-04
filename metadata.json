@@ -1,0 +1,6 @@
+{
+  "name": "SKYCAST",
+  "description": "Ob-havoni oldindan biling — Dunyoning istalgan nuqtasi uchun real vaqtdagi ob-havo, soatlik va 7 kunlik prognoz, interaktiv xarita va statistika platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
